@@ -1,30 +1,37 @@
-Credimus in unum deum, patrem omnipotentem,
-uisibilium et inuisibilium factorem.
+Credo in unum Deum, Patrem omnipotentem,
+factorem caeli et terrae,
+visibilium omnium et invisibilium.
 
-et in unum dominum Iesum Christum filium dei,
-natum de patre,
-hoc est de substantia patris,
-deum de deo,
-lumen de lumine,
-deum uerum de deo uero,
-natum, non factum,
-unius substantiae cum patre,
-quod Graeci dicunt ‘omousion’,
-per quem omnia facta sunt,
-siue quae in caelo siue quae in terra,
-qui propter nos homines et propter nostram salutem descendit,
-incarnatus est,
-homo factus est,
-passus est
-et resurrexit tertia die,
-ascendit in caelos,
-uenturus iudicare uiuos et mortuos.
+Et in unum Dominum Iesum Christum, Filium Dei unigenitum;
+de Patre natum ante omnia saecula;
+lumen de lumine;
+Deum verum de Deo vero;
+natum, non factum;
+consubstantialem Patris;
+per quem omnia facta sunt;
+qui propter nos homines, et propter nostram salutem descendentem
+de caelis;
+et incarnatum
+de Spiritu sancto et Maria virgine,
+et humanatum;
+crucifixum etiam pro nobis sub Pontio Pilato,
+et passum
+et sepultum;
+et resurgentem tertia die
+secundum Scripturas;
+et ascendentem in caelos
+et sedentem ad dexteram Patris;
+et iterum venturum cum gloria iudicare vivos et mortuos;
+cuius regni non erit finis.
 
-et in spiritum sanctum.
+Et in Spiritum sanctum
+Dominum et vivificatorem;
+ex Patre procedentem;
+qui cum Patre et Filio simul adoratum et conglorificatum:
+qui locutus est per prophetas.
 
-eos autem, qui dicunt: ‘erat, quando non erat’
-et ‘priusquam nasceretur, non erat’
-et quia ‘ex nullis extantibus factus est’, quod Graeci ‘ex uc onton’ dicunt,
-uel alia substantia
-dicentes ‘mutabilem et conuertibilem filium dei’,
-hos anathematizat catholica et apostolica ecclesia.
+In unam sanctam, catholicam et apostolicam ecclesiam.
+Confiteor unum baptisma in remissionem peccatorum.
+Spero resurrectionem mortuorum,
+et vitam futuri saeculi.
+Amen.
