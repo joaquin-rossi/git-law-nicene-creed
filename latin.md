@@ -26,7 +26,7 @@ cuius regni non erit finis.
 
 Et in Spiritum sanctum
 Dominum et vivificatorem;
-ex Patre procedentem;
+ex Patre Filioque procedentem;
 qui cum Patre et Filio simul adoratum et conglorificatum:
 qui locutus est per prophetas.
 
